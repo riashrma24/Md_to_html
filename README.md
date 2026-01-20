@@ -93,3 +93,6 @@ Frontend sends Markdown via fetch()
 Backend returns rendered HTML
 
 HTML is injected using dangerouslySetInnerHTML
+
+<img width="677" height="794" alt="image" src="https://github.com/user-attachments/assets/3f2bbde5-09cb-4612-92ee-128604c2a8fb" />
+
